@@ -11,3 +11,8 @@ Listings/
 *.sct
 *.htm
 *.lnp
+__pycache__/
+*.py[cod]
+*$py.class
+.idea/
+.ok_history
